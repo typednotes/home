@@ -10,6 +10,10 @@ push to `main` (or manually via *Actions → Deploy to GitHub Pages → Run work
 
 ## Local preview
 
+Use `./run.sh examples preview` for a loopback-only preview or
+`./run.sh build site` to assemble the Pages files under `output/site`.
+`./run.sh --help` lists the commands and defaults from [`run.toml`](run.toml).
+
 ```sh
 python3 -m http.server 8000
 # open http://localhost:8000
