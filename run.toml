@@ -1,0 +1,11 @@
+# Project tasks. Use single-line literal strings. Inline comments appear in help.
+[build]
+default = 'site'
+site = 'mkdir -p output/site && cp index.html privacy.html terms.html output/site/' # Assemble the GitHub Pages files locally.
+
+[test]
+unavailable = 'No automated site tests are configured; use the local preview.'
+
+[examples]
+default = 'preview'
+preview = 'python3 -m http.server 8000 --bind 127.0.0.1' # Preview the site at http://127.0.0.1:8000.
